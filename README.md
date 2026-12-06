@@ -14,6 +14,16 @@ $$\mathcal{L} = \mathcal{L}_{\text{Go}} + \mathcal{L}_{\text{Rust}} + \mathcal{L
 | **Rust** | Where correctness matters: units, dimensions and numerical code |
 | **Python** | Notebooks, Kaggle solvers and quick numerical experiments |
 
+### Physics, from small to large
+
+| Repo | Scale | What it does |
+| --- | --- | --- |
+| [**bhray**](https://github.com/rehabaam/bhray) | a few r<sub>s</sub> | Black hole ray tracer in pure Go: light bent through Schwarzschild spacetime onto a Doppler-beamed accretion disk |
+| [**cosmic-web-nbody**](https://github.com/rehabaam/cosmic-web-nbody) | 100 Mpc/h | Particle-mesh N-body simulation in Python that grows filaments, clusters and voids in ΛCDM |
+| [**cmb-explorer**](https://github.com/rehabaam/cmb-explorer) | ≈ 14 Gpc | Fits flat ΛCDM to the Planck 2018 CMB power spectrum with CAMB and shows how Ωb and Ωm move the acoustic peaks |
+
+The Collatz conjecture, twice: in [Go](https://github.com/rehabaam/3xplus1) and in [Rust](https://github.com/rehabaam/collatz-conjecture).
+
 ### What I'm working on
 
 - **physics-mcp**: a unit-aware physics library in Rust, served as an MCP server so AI agents get dimension-checked answers
@@ -22,6 +32,6 @@ $$\mathcal{L} = \mathcal{L}_{\text{Go}} + \mathcal{L}_{\text{Rust}} + \mathcal{L
 
 ### Elsewhere
 
-[Website](https://rehabaam.github.io) · [Kaggle](https://www.kaggle.com/rehabaam) · [X / Twitter](https://twitter.com/rehabaam)
+[Website](https://rehabaam.github.io) · [LinkedIn](https://www.linkedin.com/in/ahmad-samra-a0aa471b) · [Kaggle](https://www.kaggle.com/rehabaam) · [X / Twitter](https://twitter.com/rehabaam)
 
 Feel free to reuse any of the code here if you find it useful.

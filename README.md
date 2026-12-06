@@ -6,13 +6,14 @@
 
 ### The Lagrangian of my stack
 
-$$\mathcal{L} = \mathcal{L}_{\text{Go}} + \mathcal{L}_{\text{Rust}} + \mathcal{L}_{\text{Python}}$$
+$$\mathcal{L} = \mathcal{L}_{\text{Go}} + \mathcal{L}_{\text{Rust}} + \mathcal{L}_{\text{Python}} + \mathcal{L}_{\text{data}}$$
 
 | Term | What I use it for |
 | --- | --- |
 | **Go** | Services and backends: weather data pipelines, APIs, things that should just keep running |
 | **Rust** | Where correctness matters: units, dimensions and numerical code |
 | **Python** | Notebooks, Kaggle solvers and quick numerical experiments |
+| **Data** | Machine learning and statistics, from a notebook to a model. Certified Data Scientist (DataScientest, 2025); see the [Covid-19 chest X-ray project](https://github.com/rehabaam/ds_covid19_project) |
 
 ### Physics, from small to large
 
@@ -28,7 +29,6 @@ The Collatz conjecture, twice: in [Go](https://github.com/rehabaam/3xplus1) and 
 
 - **physics-mcp**: a unit-aware physics library in Rust, served as an MCP server so AI agents get dimension-checked answers
 - **mycast**: a personal 3-day weather forecast in Go that blends the ECMWF model with corrections learned from my own Netatmo station
-- **[Santa 2026](https://www.kaggle.com/competitions/santa-2026)**: building numbers from + − × ÷ in as few instructions as possible
 
 ### Elsewhere
 
